@@ -21,6 +21,7 @@ What follows is the primer I would have liked to get when I first got access to 
 Any AI you use is, at its foundation, two things: a model and some context.
 
 ![AI = model + context](/assets/images/context-management-for-normies/figure-1.jpg)
+
 *AI = model + context*
 
 The **model** is a set of rules about how to make associations between inputs. You can think of it like the engine of the AI - some are very powerful but are slow and expensive to run, while some are not so powerful but faster and cheaper. Once you become comfortable with using AI, learning to pick the right model for your work can be very helpful.
@@ -35,11 +36,13 @@ When an AI responds to you, it looks at the *entire* context and decides what wo
 One way of addressing these limitations is built into the model when it is created - its **context window**. This is simply the maximum context size a model can process at one time. If the context window is filled up, you have to either “compact” the context (this may not even be an option for you, depending on your AI), or start a new session and reset the context window.
 
 ![The possible size of the context is limited by the context window.](/assets/images/context-management-for-normies/figure-2.jpg)
+
 *The possible size of the context is limited by the context window.*
 
 You could keep running an AI right up to 99.99% of its context window, but in practice, AI gradually performs worse as its context window fills up. This is one common source of hallucinations and other errors.
 
 ![A full context window can contribute to the AI making mistakes.](/assets/images/context-management-for-normies/figure-3.jpg)
+
 *A full context window can contribute to the AI making mistakes.*
 
 Typically, just chatting with an AI doesn’t fill up its context window very quickly, because your prompts and its responses don’t take up a lot of space. But increasingly, we’re interacting with AI in more sophisticated ways, with inputs and outputs other than chat text, and these additional interactions can fill up the context window very quickly.
@@ -47,6 +50,7 @@ Typically, just chatting with an AI doesn’t fill up its context window very qu
 When we add these additional inputs and outputs to an AI, it becomes an **agent**. Agents are very impressive and can do many different kinds of work, but at their core, they are still a model and some context - just with additional tools for interacting with other systems.
 
 ![Agents are AIs with additional tools to interact with the world - which means more context.](/assets/images/context-management-for-normies/figure-4.jpg)
+
 *Agents are AIs with additional tools to interact with the world - which means more context.*
 
 These tools make agents very capable, but they also enable them to make big mistakes. Understanding and managing context is even more important for agents, if we want to get the right results from them.
@@ -66,6 +70,7 @@ And, whereas most of us only have a few models to choose from, we have much more
 The goal with context management is to get the AI where it has the exact context it needs to accomplish its task, and no more. We can think of this as the AI’s “smart zone”:
 
 ![We want to get into the smart zone as soon as possible, and stay there as long as possible.](/assets/images/context-management-for-normies/figure-5.png)
+
 *We want to get into the smart zone as soon as possible, and stay there as long as possible.*
 
 We can use three broad strategies to keep AI in that smart zone - resetting, focusing, and summarizing the context it works over.
@@ -77,6 +82,7 @@ Every time you start a new session - a new chat, for example - an agent only kno
 This can feel like a big drawback to working with AI, because it means you have to provide what the AI needs to do its work, every single session. But it’s also an opportunity: you have a “reset button” that gives you a lot of control over what an agent knows. Any time context gets too full, or an agent starts making mistakes, you can hit that button and start fresh.
 
 ![Starting work in a new session can often lead to better results.](/assets/images/context-management-for-normies/figure-6.jpg)
+
 *Starting work in a new session can often lead to better results.*
 
 This reset button underlays a lot of the following context management strategies. And as we’ll see, there are ways we can quickly and effectively provide fresh sessions with the necessary context.
@@ -86,6 +92,7 @@ This reset button underlays a lot of the following context management strategies
 Earlier, I mentioned that AI always works over its entire context every time you give it instructions, and that too much context means the AI will start to perform worse. This has another implication: that the *wrong* context can also degrade performance.
 
 ![A session that already contains one mistake is likely to contain more.](/assets/images/context-management-for-normies/figure-7.jpg)
+
 *A session that already contains one mistake is likely to contain more.*
 
 When a session includes mistakes made by the AI, these mistakes can pollute the context and influence the model into making more mistakes. More subtly, unrelated context “distracts” the AI and uses up the context budget for the task you’re working on, even if it doesn’t contain mistakes.
@@ -142,6 +149,7 @@ Neither of these instincts are wrong, but indulging them without any structure m
 When you use these strategies across multiple sessions, the results build on one another:
 
 ![Effective context management creates a virtuous cycle in your work with AI.](/assets/images/context-management-for-normies/figure-8.png)
+
 *Effective context management creates a virtuous cycle in your work with AI.*
 
 With time and experience, you’ll develop your own sense of what context management strategies work for you, and when an AI is, or isn’t, working well.
