@@ -700,6 +700,9 @@ resetDialog.addEventListener("close", () => {
   const choice = resetDialog.returnValue;
   resetDialog.returnValue = "";
   if (choice === "reset") {
+    doneSteps.delete(step);
+    storage.set(`${KEY}-done`, JSON.stringify([...doneSteps]));
+    updateStepButtons();
     load(STARTERS[step]);
     run();
   }
